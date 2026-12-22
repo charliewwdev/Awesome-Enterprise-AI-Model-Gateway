@@ -71,3 +71,16 @@ The standalone **AI Gateway** market is estimated at **$0.88B – $2.4B** (2025�
 
 ## ⭐ Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-AI-Model-Gateway&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-AI-Model-Gateway&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Enterprise AI Model Gateway**! 🙏
+
+If you found this repository helpful, please consider:
+- ⭐ **Starring** the repository to show your support
+- 🍴 **Forking** and contributing new open-source AI gateways or updates
+- 📢 **Sharing** it with your team and the developer community
+
+You can also support my work by buying me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕💖.
