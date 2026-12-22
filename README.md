@@ -1,12 +1,37 @@
-# Awesome Enterprise AI Model Gateway
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Enterprise AI Model Gateway Banner" width="100%" />
+</p>
 
-> Top Enterprise AI Model Gateways (Open-Source & SaaS) — 🌟 Star if you like it! 🌟
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/AI%20Gateway-Enterprise%20LLM%20Routing-0ea5e9?style=flat-square" alt="Enterprise AI Gateway"/>
+  <img src="https://img.shields.io/badge/Open--Source-%26%20SaaS-10b981?style=flat-square" alt="Open Source and SaaS"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-A curated list of the top enterprise AI model gateways, LLM routers, and proxy platforms for unified multi-model access, observability, caching, rate limiting, and governance.
+# 🚀 Awesome Enterprise AI Model Gateway
+
+> 🌟 **Top Enterprise AI Model Gateways, LLM Routers & Multi-Model AI Proxies (Open-Source & SaaS)** — Star if you find this helpful! 🌟
+
+An **Enterprise AI Model Gateway** (also known as an **LLM Gateway**, **AI Proxy**, or **Multi-Model Router**) sits between your applications and foundation model providers (OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure OpenAI, and self-hosted open-weights models) to provide unified APIs, semantic caching, token rate limiting, automatic fallbacks, guardrails, observability, and cost governance.
+
+## 📑 Table of Contents
+
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🔓 Open-Source AI Model Gateways](#-open-source-ai-model-gateways)
+- [⭐ Star History](#-star-history)
 
 ---
 
-## SaaS / Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The standalone **AI Gateway** market is estimated at **$0.88B – $2.4B** (2025–2026) and is projected to reach **$11B – $15B+** by the mid-2030s (~20%–29% CAGR), while the broader **LLMOps** ecosystem sits at **$4.4B – $8.0B** in 2026. The sector is currently **moderately fragmented**: hyperscalers and enterprise data platforms (Palantir, Databricks, Cloudflare) bundle gateway capabilities into broader suites, while specialized startups (OpenRouter, Portkey, Helicone) and open-source proxies (LiteLLM, Kong, One API) compete on developer experience, zero-markup routing, and multi-cloud neutrality rather than a single winner-take-all monopoly.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 *Sorted by Company Valuation / Market Cap (Descending).*
 
@@ -24,15 +49,25 @@ A curated list of the top enterprise AI model gateways, LLM routers, and proxy p
 
 ---
 
-## Open-Source
+## 🔓 Open-Source AI Model Gateways
 
-| Project | Language / Stack | Key Features | License |
-| :--- | :--- | :--- | :--- |
-| **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** | Python | Unified OpenAI-compatible proxy for 100+ LLMs, spend tracking, virtual keys, load balancing, and fallbacks. | MIT |
-| **[Portkey AI Gateway (OSS)](https://github.com/Portkey-AI/gateway)** | TypeScript / Node.js | Lightweight, blazing-fast AI gateway supporting 250+ LLMs, automatic retries, fallbacks, and guardrails. | MIT |
-| **[Helicone (OSS)](https://github.com/Helicone/helicone)** | TypeScript / Next.js | Self-hostable LLM observability, proxy gateway, caching, and prompt management. | Apache-2.0 |
-| **[Kong Gateway (OSS)](https://github.com/Kong/kong)** | Lua / Go | High-performance API gateway with open-source AI proxy, AI prompt decorator, and rate-limiting plugins. | Apache-2.0 |
-| **[TensorZero](https://github.com/tensorzero/tensorzero)** | Rust | High-throughput LLM gateway, observability, optimization, and experimentation framework. | Apache-2.0 |
-| **[One API / New API](https://github.com/songquanpeng/one-api)** | Go | OpenAI-compatible multi-model gateway with token management, user quotas, and channel load balancing. | MIT |
-| **[Bifrost](https://github.com/maximhq/bifrost)** | Go | Ultra-low-latency open-source AI gateway with automatic failover, load balancing, and MCP support. | Apache-2.0 |
-| **[RouteLLM](https://github.com/lm-sys/RouteLLM)** | Python | Framework for serving and evaluating cost-effective LLM routers (by LMSYS). | Apache-2.0 |
+*Sorted by GitHub Stars (Descending).*
+
+| Project | Stars | Language / Stack | Key Features | License |
+| :--- | :---: | :--- | :--- | :--- |
+| **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** | [![Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers) | Python | Unified OpenAI-compatible proxy for 100+ LLMs, spend tracking, virtual keys, load balancing, and fallbacks. | MIT |
+| **[Kong Gateway (OSS)](https://github.com/Kong/kong)** | [![Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers) | Lua / Go | High-performance API gateway with open-source AI proxy, AI prompt decorator, and rate-limiting plugins. | Apache-2.0 |
+| **[One API / New API](https://github.com/songquanpeng/one-api)** | [![Stars](https://img.shields.io/github/stars/songquanpeng/one-api?style=social&color=white)](https://github.com/songquanpeng/one-api/stargazers) | Go | OpenAI-compatible multi-model gateway with token management, user quotas, and channel load balancing. | MIT |
+| **[Portkey AI Gateway (OSS)](https://github.com/Portkey-AI/gateway)** | [![Stars](https://img.shields.io/github/stars/Portkey-AI/gateway?style=social&color=white)](https://github.com/Portkey-AI/gateway/stargazers) | TypeScript / Node.js | Lightweight, blazing-fast AI gateway supporting 250+ LLMs, automatic retries, fallbacks, and guardrails. | MIT |
+| **[TensorZero](https://github.com/tensorzero/tensorzero)** | [![Stars](https://img.shields.io/github/stars/tensorzero/tensorzero?style=social&color=white)](https://github.com/tensorzero/tensorzero/stargazers) | Rust | High-throughput LLM gateway, observability, optimization, and experimentation framework. | Apache-2.0 |
+| **[Bifrost](https://github.com/maximhq/bifrost)** | [![Stars](https://img.shields.io/github/stars/maximhq/bifrost?style=social&color=white)](https://github.com/maximhq/bifrost/stargazers) | Go | Ultra-low-latency open-source AI gateway with automatic failover, load balancing, and MCP support. | Apache-2.0 |
+| **[Helicone (OSS)](https://github.com/Helicone/helicone)** | [![Stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers) | TypeScript / Next.js | Self-hostable LLM observability, proxy gateway, caching, and prompt management. | Apache-2.0 |
+| **[RouteLLM](https://github.com/lm-sys/RouteLLM)** | [![Stars](https://img.shields.io/github/stars/lm-sys/RouteLLM?style=social&color=white)](https://github.com/lm-sys/RouteLLM/stargazers) | Python | Framework for serving and evaluating cost-effective LLM routers (by LMSYS). | Apache-2.0 |
+| **[kgateway](https://github.com/kgateway-dev/kgateway)** | [![Stars](https://img.shields.io/github/stars/kgateway-dev/kgateway?style=social&color=white)](https://github.com/kgateway-dev/kgateway/stargazers) | Go | Kubernetes-native API & AI gateway built on Envoy with LLM routing and token rate limiting. | Apache-2.0 |
+| **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** | [![Stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers) | Go | Open-source AI gateway built on Envoy Proxy and Kubernetes Gateway API for LLM traffic management. | Apache-2.0 |
+| **[BricksLLM](https://github.com/bricks-cloud/BricksLLM)** | [![Stars](https://img.shields.io/github/stars/bricks-cloud/BricksLLM?style=social&color=white)](https://github.com/bricks-cloud/BricksLLM/stargazers) | Go | Enterprise-grade cloud-native AI gateway with rate limiting, cost control, and PII masking. | MIT |
+
+---
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-AI-Model-Gateway&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-AI-Model-Gateway&type=date&legend=top-left)

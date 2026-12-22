@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#141b33"/>
+      <stop offset="100%" stop-color="#0d1629"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="200" cy="90" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;250;200" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;930;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Gateway Routing Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="2" fill="none" opacity="0.35">
+    <path d="M 60 80 Q 300 40 600 160 T 1140 80" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" values="0;-32" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 240 Q 320 280 600 160 T 1140 240" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" values="0;32" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, never occluded) -->
+  <g transform="translate(600, 145)" text-anchor="middle">
+    <text y="-18" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Enterprise AI Model Gateway
+    </text>
+    <text y="26" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">
+      Unified LLM Routing, Observability, Guardrails &amp; Cost Governance (Open-Source &amp; SaaS)
+    </text>
+    <rect x="-180" y="52" width="360" height="4" rx="2" fill="url(#accentGrad)"/>
+  </g>
+</svg>
